@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProfersorCRUDApp", "ProfersorCRUDApp.csproj", "{8D197F22-AAD8-4088-AAA0-65A097F46478}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8D197F22-AAD8-4088-AAA0-65A097F46478}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D197F22-AAD8-4088-AAA0-65A097F46478}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D197F22-AAD8-4088-AAA0-65A097F46478}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D197F22-AAD8-4088-AAA0-65A097F46478}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EFE80B2C-0FD0-4C97-819E-A05D2D469C8D}
+	EndGlobalSection
+EndGlobal
